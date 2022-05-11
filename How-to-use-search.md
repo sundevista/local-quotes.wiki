@@ -1,4 +1,4 @@
-In `1.0.0` plugin got totaly new search field (author replacement) that supports some special operators.
+In `1.0.0` plugin got totally new search field (author replacement) that supports some special operators.
 
 ### ⭕ All notes selector
 Do you want to see any quote of any author? Just use `*` operator and use all random power!
