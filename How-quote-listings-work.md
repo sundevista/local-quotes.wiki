@@ -46,31 +46,31 @@ export const quote_long_regexp: RegExp = /^\t.+$/m;
 **quote.ts**
 ```typescript
 export async function updateQuotesVault(plugin: LocalQuotes, files: TFile[]): Promise<void> {
-	let tmpQuoteVault: Quote[] = [];
+    let tmpQuoteVault: Quote[] = [];
 
-	let current_author: string;
+    let current_author: string;
 
-	for (let file of files) {
-		current_author = '';
+    for (let file of files) {
+        current_author = '';
 
-		for (let line of (await plugin.app.vault.cachedRead(file)).split('\n')) {
-			let tline = line.trim();
-			if (current_author && quote_regexp.test(tline) && tline.length >= plugin.settings.minimalQuoteLength) {
-				// Quote case
-				uploadQuote(tmpQuoteVault, current_author, tline.slice(line.indexOf(' ')));
-			} else if (current_author && quote_long_regexp.test(line)
-				&& tline.length >= plugin.settings.minimalQuoteLength) {
+        for (let line of (await plugin.app.vault.cachedRead(file)).split('\n')) {
+            let tline = line.trim();
+            if (current_author && quote_regexp.test(tline) && tline.length >= plugin.settings.minimalQuoteLength) {
+                // Quote case
+                uploadQuote(tmpQuoteVault, current_author, tline.slice(line.indexOf(' ')));
+            } else if (current_author && quote_long_regexp.test(line)
+                && tline.length >= plugin.settings.minimalQuoteLength) {
 
-				appendToLastQuote(tmpQuoteVault, clearFromMarkdownStyling(current_author), tline);
-			} else if (author_regexp.test(tline)) {
-				// Author case
-				current_author = line.split(':::')[1].trim();
-			} else {
-				// Empty line or other string (author reset case)
-				current_author = '';
-			}
-		}
-	}
+                appendToLastQuote(tmpQuoteVault, clearFromMarkdownStyling(current_author), tline);
+            } else if (author_regexp.test(tline)) {
+                // Author case
+                current_author = line.split(':::')[1].trim();
+            } else {
+                // Empty line or other string (author reset case)
+                current_author = '';
+            }
+        }
+    }
 
 	plugin.settings.quoteVault = tmpQuoteVault;
 	await plugin.saveSettings();
