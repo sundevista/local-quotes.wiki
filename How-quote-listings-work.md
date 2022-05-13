@@ -14,6 +14,14 @@ If you create a quote listing, you need to know note's and syntax requirements:
 2. Author's line must be surrounded by `:::` (see [example](#example))
 3. Quote's line starts with `-` or `1.` (not only 1, any digit 😄), just use markdown's ordered or unordered lists
 
+### 🔽 Multi-line quotes
+If you want to add quote that has more than 1 line you can use tab to append line to previous quote, so just use the syntax below:
+```
+:::Cat:::
+- — Do you really like fish?
+	— Of course, stupid human!
+```
+
 ## 🔗 Example
 <img src="https://i.imgur.com/WPx7xZv.png" alt="example" width="50%"/> 
 
