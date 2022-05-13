@@ -22,6 +22,14 @@ If you want to add quote that has more than 1 line you can use tab to append lin
 	— Of course, stupid human!
 ```
 
+```
+:::Cat:::
+- First line of the quote
+	Next line of the quote
+```
+
+In the Obsidian preview mode it looks much better.
+
 ## 🔗 Example
 <img src="https://i.imgur.com/WPx7xZv.png" alt="example" width="50%"/> 
 
