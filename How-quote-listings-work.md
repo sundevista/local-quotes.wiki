@@ -3,11 +3,6 @@
 ## ❔ What is quote listing
 It's s way to organize your own quotes with a special syntax. You just write author's name and starting to write your quotes, line by line. Every empty line or character that doesn't match any pattern (author or quote) will break the quote series and stop searching quotes, until the next author match appears.
 
-## 🐈‍⬛ Performance issues
-Until `1.2.3` plugin was updating `quoteVault` every time when you open quote block. So if you've more than 100 notes or powerless computer, you should wait until all scans and checks passes. In my case (with ~600 notes) I was waiting about 2 seconds to render my quote. And it's disgusting! So, from `1.2.4` `quoteVault` updating only when you open some 'Local Quotes' modal and obsidian startup. So if you added new quote and want to see it immediately without using modals to create quote block, you can just use `Rescan vault for local quotes` command and your quote vault will update at the moment.
-
-But there is a `Rescan quote's listing on block render` setting that return old code block behavior.
-
 ## ⭕ Requirements
 If you create a quote listing, you need to know note's and syntax requirements:
 1. A note must have the `quotes` (can be changed in settings) tag in it content or YAML frontmatter
@@ -15,7 +10,7 @@ If you create a quote listing, you need to know note's and syntax requirements:
 3. Quote's line starts with `-` or `1.` (not only 1, any digit 😄), just use markdown's ordered or unordered lists
 
 ### 🔽 Multi-line quotes
-If you want to add quote that has more than 1 line you can use tab to append line to previous quote, so just use the syntax below:
+If you want to add a quote that has more than 1 line you can use tab to append a line to the previous quote, so just use the syntax below:
 ```
 :::Cat:::
 - — Do you really like fish?
@@ -28,7 +23,7 @@ If you want to add quote that has more than 1 line you can use tab to append lin
 	Next line of the quote
 ```
 
-In the Obsidian preview mode it looks much better.
+In the Obsidian preview mode, it looks much better.
 
 ## 🔗 Example
 <img src="https://i.imgur.com/WPx7xZv.png" alt="example" width="50%"/> 
