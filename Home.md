@@ -2,4 +2,4 @@
 
 Here you can find more detailed instructions for `local-quote`'s features.
 
-- If you wanna switch from 0.x.x to 1.x.x you need to visit [this page](https://github.com/ka1tzyu/local-quotes/wiki/How-to-switch-from-%600.x.x%60-to-%601.x.x%60).
+- If you want to switch from `0.x.x` to `1.x.x` you need to visit [this page](https://github.com/ka1tzyu/local-quotes/wiki/How-to-switch-from-%600.x.x%60-to-%601.x.x%60).
